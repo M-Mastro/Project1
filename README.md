@@ -58,7 +58,9 @@ Figure 3. Disability compensation recipients by age group graph
 
 # Results
 Question 1: Texas has more female and male recipients than Florida.
+
 Question 2: All US states do not have higher female recipient percentages than male.
+
 Question 3: Ages 65 and older have more recipients than ages 45-64.
 
 # Conclusions
